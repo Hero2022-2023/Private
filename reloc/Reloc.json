@@ -12,14 +12,14 @@
       "bundleIdentifier": "dev.reloc.ios",
       "developerName": "Reukix",
       "subtitle": "外设级定位模拟",
-      "version": "1.0.6",
-      "versionDate": "2026-11-28",
-      "versionDescription": "• 新增手绘轨迹与虚拟摇杆模式\n• 新增 GPX 导入/导出与 JSON 整库备份\n• 增强远距离（>15 km）定位与防回弹\n• 新增繁体中文、日语、韩语（共 5 种语言）\n• 修复海外与港澳台 GCJ-02 偏移问题",
-      "downloadURL": "https://github.com/Reukix/Reloc/releases/download/v1.0.6/Reloc.ipa",
+      "version": "1.0.7",
+      "versionDate": "2026-11-29",
+      "versionDescription": "• 内部地图方向箭头跟随轨迹航向旋转\n• 手绘轨迹支持续画与分段撤销（最多 20 层）\n• 步行/跑步配速自由调节，精确到 1 秒\n• 轨迹卡片内一键切换已保存预设路线\n• 拟真卫星遥测与 EGM96 大地水准面\n• 新增阿拉伯语（共 6 种语言）与动态 RTL 排版",
+      "downloadURL": "https://github.com/Reukix/Reloc/releases/download/v1.0.7/Reloc.ipa",
       "localizedDescription": "通过本机虚拟外设实现外设级定位注入（iAP2 / MFi-v3 / NMEA）。支持定格定位与真实道路轨迹模拟，无需电脑、配对文件、代理或 VPN。",
       "iconURL": "https://raw.githubusercontent.com/Reukix/Reloc/main/Reloc/Assets.xcassets/AppIcon.appiconset/icon.png",
       "tintColor": "#007AFF",
-      "size": 4452977
+      "size": 4749498
     }
   ]
 }
