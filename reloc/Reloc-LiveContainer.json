@@ -11,27 +11,27 @@
       "bundleIdentifier": "dev.reloc.ios",
       "category": "utilities",
       "developerName": "Reukix",
-      "downloadURL": "https://github.com/Reukix/Reloc/releases/download/v1.0.5/Reloc.ipa",
+      "downloadURL": "https://github.com/Reukix/Reloc/releases/download/v1.0.6/Reloc.ipa",
       "iconURL": "https://raw.githubusercontent.com/Reukix/Reloc/main/Reloc/Assets.xcassets/AppIcon.appiconset/icon.png",
       "localizedDescription": "通过本机虚拟外设实现外设级定位注入（iAP2 / MFi-v3 / NMEA）。支持定格定位与真实道路轨迹模拟，无需电脑、配对文件、代理或 VPN。",
       "minOSVersion": "16.0",
       "name": "Reloc",
-      "size": 3777311,
+      "size": 4452977,
       "subtitle": "外设级定位模拟",
       "tintColor": "#007AFF",
-      "version": "1.0.5",
+      "version": "1.0.6",
       "versionDate": "2026-11-28",
-      "versionDescription": "• 新增轨迹模拟模式（多途经点、步行/跑步/骑行/驾车）\n• 新增 Apple 快捷指令支持\n• 改用纯原生定位后台模式\n• 最低支持 iOS / iPadOS 16.0",
+      "versionDescription": "• 新增手绘轨迹与虚拟摇杆模式\n• 新增 GPX 导入/导出与 JSON 整库备份\n• 增强远距离（>15 km）定位与防回弹\n• 新增繁体中文、日语、韩语（共 5 种语言）\n• 修复海外与港澳台 GCJ-02 偏移问题",
       "versions": [
         {
-          "buildVersion": "6",
-          "date": "2026-11-28T04:36:14Z",
-          "downloadURL": "https://github.com/Reukix/Reloc/releases/download/v1.0.5/Reloc.ipa",
-          "localizedDescription": "• 新增轨迹模拟模式（多途经点、步行/跑步/骑行/驾车）\n• 新增 Apple 快捷指令支持\n• 改用纯原生定位后台模式\n• 最低支持 iOS / iPadOS 16.0",
+          "buildVersion": "7",
+          "date": "2026-11-28T17:54:27Z",
+          "downloadURL": "https://github.com/Reukix/Reloc/releases/download/v1.0.6/Reloc.ipa",
+          "localizedDescription": "• 新增手绘轨迹与虚拟摇杆模式\n• 新增 GPX 导入/导出与 JSON 整库备份\n• 增强远距离（>15 km）定位与防回弹\n• 新增繁体中文、日语、韩语（共 5 种语言）\n• 修复海外与港澳台 GCJ-02 偏移问题",
           "minOSVersion": "16.0",
-          "releaseDate": "2026-11-28T04:36:14Z",
-          "size": 3777311,
-          "version": "1.0.5"
+          "releaseDate": "2026-11-28T17:54:27Z",
+          "size": 4452977,
+          "version": "1.0.6"
         }
       ]
     }
