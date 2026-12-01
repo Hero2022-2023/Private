@@ -7,6 +7,8 @@
 DOMAIN-SUFFIX,media.lumenvids.com,DIRECT
 # 折纸CF
 DOMAIN-SUFFIX,zhezhi.art,DIRECT
+DOMAIN-SUFFIX,zzxx.origamiart.uk,DIRECT
+DOMAIN-SUFFIX,zhezhi.dynv6.net,DIRECT
 
 # 瞬影
 # v1.1.0 瞬影播放链路直连白名单: 服务器 yd.emby.syemby.com 与其 302 媒体流走的 139 接口 (139.com) 和移动云盘对象存储 (cmecloud.cn) 全部强制 DIRECT, 不走代理节点 (瞬影PRO只认中国大陆 IP)。本模块只含下面三条规则, 无其他段落; Surge 模块规则会插入主配置规则列表最前面, 优先于主配置生效。
